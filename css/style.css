@@ -19,3 +19,43 @@ body {
 .section { padding: 6rem 0 3rem; min-height: 60vh; }
 
 footer { background: var(--color-dark); color: var(--color-light); }
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  padding-top: 70px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(43, 29, 20, 0.65), rgba(43, 29, 20, 0.65)),
+    url("../img/hero.jpg") center / cover no-repeat,
+    linear-gradient(135deg, #b5532a, #2b1d14);
+}
+
+.hero-tag {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  color: #f0c9a8;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  max-width: 550px;
+  margin: 0 auto 2rem;
+  font-size: 1.15rem;
+}
+
+.btn-primary-custom {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.btn-primary-custom:hover {
+  background: #96431f;
+  border-color: #96431f;
+  color: #fff;
+}

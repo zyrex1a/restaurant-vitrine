@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #b5532a;   /* terracotta */
+  --color-dark: #2b1d14;
+  --color-light: #faf5ee;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, "Segoe UI", sans-serif;
+  background: var(--color-light);
+  color: var(--color-dark);
+}
+
+.navbar { background: var(--color-dark); }
+.navbar-brand, .nav-link { color: var(--color-light) !important; }
+.nav-link:hover { color: var(--color-primary) !important; }
+
+.section { padding: 6rem 0 3rem; min-height: 60vh; }
+
+footer { background: var(--color-dark); color: var(--color-light); }

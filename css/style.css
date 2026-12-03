@@ -19,6 +19,7 @@ body {
 .section { padding: 6rem 0 3rem; min-height: 60vh; }
 
 footer { background: var(--color-dark); color: var(--color-light); }
+
 /* ===== Hero ===== */
 .hero {
   min-height: 100vh;
@@ -59,3 +60,69 @@ footer { background: var(--color-dark); color: var(--color-light); }
   border-color: #96431f;
   color: #fff;
 }
+
+/* ===== Menu ===== */
+.menu-section { background: #fff; }
+
+.section-heading { margin-bottom: 3rem; }
+
+.section-tag {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.menu-category {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.menu-item { margin-bottom: 1.5rem; }
+
+.menu-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.menu-item-head h4 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.menu-item .price {
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.menu-item p {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: #6b5b4e;
+}
+
+/* ===== Menu filters ===== */
+.menu-filters { margin-bottom: 2.5rem; }
+
+.filter-btn {
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  background: transparent;
+  margin: 0 0.25rem 0.5rem;
+  border-radius: 50px;
+  padding: 0.4rem 1.2rem;
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+#menu-search { max-width: 350px; }

@@ -28,20 +28,95 @@
   </nav>
 
   <main>
-  <section id="accueil" class="hero d-flex align-items-center text-center">
-   <div class="container">
-    <p class="hero-tag">Cuisine marocaine traditionnelle</p>
-    <h1 class="hero-title">Dar Atlas</h1>
-    <p class="hero-text">Des saveurs authentiques, préparées chaque jour avec des produits frais.</p>
-     <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
-       <a href="#menu" class="btn btn-primary-custom btn-lg">Voir le menu</a>
-       <a href="#contact" class="btn btn-outline-light btn-lg">Réserver une table</a>
-     </div>
-    </div>
-  </section>
-    <section id="menu" class="section"><div class="container"><h2>Menu</h2></div></section>
+
+    <section id="accueil" class="hero d-flex align-items-center text-center">
+      <div class="container">
+        <p class="hero-tag">Cuisine marocaine traditionnelle</p>
+        <h1 class="hero-title">Dar Atlas</h1>
+        <p class="hero-text">Des saveurs authentiques, préparées chaque jour avec des produits frais.</p>
+        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+          <a href="#menu" class="btn btn-primary-custom btn-lg">Voir le menu</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p class="section-tag">Notre carte</p>
+          <h2>Le Menu</h2>
+        </div>
+
+        <div class="menu-filters text-center">
+          <div class="mb-3">
+            <button class="btn filter-btn active" data-filter="all">Tous</button>
+            <button class="btn filter-btn" data-filter="entrees">Entrées</button>
+            <button class="btn filter-btn" data-filter="plats">Plats</button>
+            <button class="btn filter-btn" data-filter="desserts">Desserts</button>
+          </div>
+          <input type="search" id="menu-search" class="form-control mx-auto" placeholder="Rechercher un plat...">
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-lg-4 menu-col" data-category="entrees">
+            <h3 class="menu-category">Entrées</h3>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Zaalouk</h4><span class="price">30 DH</span></div>
+              <p>Salade d'aubergines et tomates cuites aux épices.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Harira</h4><span class="price">25 DH</span></div>
+              <p>Soupe traditionnelle aux lentilles, pois chiches et coriandre.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Briouates</h4><span class="price">35 DH</span></div>
+              <p>Feuilletés croustillants à la viande hachée ou au fromage.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 menu-col" data-category="plats">
+            <h3 class="menu-category">Plats</h3>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Tajine d'agneau</h4><span class="price">90 DH</span></div>
+              <p>Agneau mijoté aux pruneaux, amandes et miel.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Couscous royal</h4><span class="price">100 DH</span></div>
+              <p>Semoule fine, légumes de saison, poulet et viande.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Pastilla au poulet</h4><span class="price">80 DH</span></div>
+              <p>Feuilles croustillantes, poulet, amandes et cannelle.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 menu-col" data-category="desserts">
+            <h3 class="menu-category">Desserts</h3>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Pastilla au lait</h4><span class="price">35 DH</span></div>
+              <p>Crème légère, feuilles croustillantes et amandes grillées.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Cornes de gazelle</h4><span class="price">30 DH</span></div>
+              <p>Pâtisserie fine fourrée à la pâte d'amande.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-head"><h4>Thé à la menthe</h4><span class="price">15 DH</span></div>
+              <p>Le thé traditionnel, servi bien chaud.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <p id="menu-empty" class="text-center mt-4 d-none">Aucun plat ne correspond à votre recherche.</p>
+      </div>
+    </section>
+
     <section id="galerie" class="section"><div class="container"><h2>Galerie</h2></div></section>
     <section id="contact" class="section"><div class="container"><h2>Contact</h2></div></section>
+
   </main>
 
   <footer class="text-center py-4">

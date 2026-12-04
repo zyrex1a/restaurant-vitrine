@@ -42,3 +42,15 @@ $(function () {
     applyFilters();
   });
 });
+// ===== Galerie : lightbox =====
+$(function () {
+  const lightbox = new bootstrap.Modal(document.getElementById("lightbox"));
+
+  $(".gallery-img").on("click", function () {
+    $("#lightbox-img").attr({
+      src: $(this).attr("src"),
+      alt: $(this).attr("alt"),
+    });
+    lightbox.show();
+  });
+});

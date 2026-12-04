@@ -163,3 +163,26 @@ footer { background: var(--color-dark); color: var(--color-light); }
   border-radius: 16px;
   box-shadow: 0 4px 16px rgba(43, 29, 20, 0.08);
 }
+/* ===== Navbar mobile ===== */
+.navbar-toggler { border-color: rgba(250, 245, 238, 0.5); }
+.navbar-toggler-icon { filter: invert(1); }
+
+/* ===== Responsive ===== */
+@media (max-width: 991.98px) {
+  .navbar-collapse { padding: 0.75rem 0; }
+}
+
+@media (max-width: 767.98px) {
+  .section { padding: 4.5rem 0 2rem; }
+  .hero { min-height: 90vh; }
+  .hero-text { font-size: 1rem; }
+  .section-heading { margin-bottom: 2rem; }
+  .menu-category { font-size: 1.3rem; }
+  .gallery-img { height: 160px; }
+  .reservation-card { padding: 1.25rem; }
+}
+
+@media (max-width: 575.98px) {
+  .filter-btn { padding: 0.35rem 0.9rem; font-size: 0.9rem; }
+  .hours-list li { flex-direction: column; gap: 0.1rem; }
+}

@@ -130,7 +130,81 @@
     </div>
   </div>
 </section>
-    <section id="contact" class="section"><div class="container"><h2>Contact</h2></div></section>
+  <section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-heading text-center">
+      <p class="section-tag">Nous trouver</p>
+      <h2>Horaires &amp; Contact</h2>
+    </div>
+
+    <div class="row g-5">
+
+      <div class="col-lg-5">
+        <h3 class="menu-category">Horaires</h3>
+        <ul class="hours-list list-unstyled">
+          <li><span>Lundi - Jeudi</span><span>12:00 - 23:00</span></li>
+          <li><span>Vendredi - Samedi</span><span>12:00 - 00:00</span></li>
+          <li><span>Dimanche</span><span>13:00 - 22:00</span></li>
+        </ul>
+
+        <h3 class="menu-category mt-4">Contact</h3>
+        <div class="contact-info">
+          <p>📍 Avenue Mohammed V, Azilal, Maroc</p>
+          <p>📞 +212 6 00 00 00 00</p>
+          <p>✉️ contact@daratlas.ma</p>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="reservation-card">
+          <h3 class="mb-4">Réserver une table</h3>
+          <form id="reservation-form" novalidate>
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label for="res-name" class="form-label">Nom complet</label>
+                <input type="text" id="res-name" class="form-control" placeholder="Votre nom">
+                <div class="invalid-feedback">Entrez votre nom (3 caractères minimum).</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="res-email" class="form-label">Email</label>
+                <input type="email" id="res-email" class="form-control" placeholder="exemple@mail.com">
+                <div class="invalid-feedback">Entrez une adresse email valide.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="res-date" class="form-label">Date</label>
+                <input type="date" id="res-date" class="form-control">
+                <div class="invalid-feedback">Choisissez une date à partir d'aujourd'hui.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="res-guests" class="form-label">Nombre de personnes</label>
+                <input type="number" id="res-guests" class="form-control" min="1" max="12" value="2">
+                <div class="invalid-feedback">Entre 1 et 12 personnes.</div>
+              </div>
+
+              <div class="col-12">
+                <label for="res-message" class="form-label">Message (facultatif)</label>
+                <textarea id="res-message" class="form-control" rows="3" placeholder="Allergies, occasion spéciale..."></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-custom btn-lg w-100">Envoyer la demande</button>
+              </div>
+
+            </div>
+          </form>
+          <div id="res-success" class="alert alert-success d-none mt-3" role="alert">
+            Merci ! Votre demande de réservation a bien été envoyée. Nous vous répondrons rapidement.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
   </main>
 

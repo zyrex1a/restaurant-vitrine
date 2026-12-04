@@ -54,3 +54,48 @@ $(function () {
     lightbox.show();
   });
 });
+// ===== Réservation : validation du formulaire =====
+$(function () {
+  const $form = $("#reservation-form");
+  const today = new Date().toISOString().split("T")[0];
+  $("#res-date").attr("min", today);
+
+  const rules = {
+    "res-name": (v) => v.trim().length >= 3,
+    "res-email": (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+    "res-date": (v) => v !== "" && v >= today,
+    "res-guests": (v) => Number(v) >= 1 && Number(v) <= 12,
+  };
+
+  const validateField = (el) => {
+    const ok = rules[el.id](el.value);
+    $(el).toggleClass("is-invalid", !ok).toggleClass("is-valid", ok);
+    return ok;
+  };
+
+  $form.find("input").on("blur", function () {
+    validateField(this);
+  });
+
+  $form.find("input").on("input", function () {
+    if ($(this).hasClass("is-invalid")) validateField(this);
+  });
+
+  $form.on("submit", function (e) {
+    e.preventDefault();
+    let valid = true;
+
+    $form.find("input").each(function () {
+      if (!validateField(this)) valid = false;
+    });
+
+    if (!valid) {
+      $("#res-success").addClass("d-none");
+      return;
+    }
+
+    $("#res-success").removeClass("d-none");
+    this.reset();
+    $form.find(".is-valid").removeClass("is-valid");
+  });
+});

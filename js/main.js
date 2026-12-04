@@ -99,3 +99,12 @@ $(function () {
     $form.find(".is-valid").removeClass("is-valid");
   });
 });
+// ===== Navbar : fermer le menu mobile après un clic =====
+$(function () {
+  $(".navbar-nav .nav-link").on("click", function () {
+    const nav = document.getElementById("nav");
+    if (nav.classList.contains("show")) {
+      bootstrap.Collapse.getOrCreateInstance(nav).hide();
+    }
+  });
+});

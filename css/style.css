@@ -141,3 +141,25 @@ footer { background: var(--color-dark); color: var(--color-light); }
   transform: scale(1.03);
   box-shadow: 0 8px 20px rgba(43, 29, 20, 0.3);
 }
+/* ===== Hours & Contact ===== */
+.contact-section { background: #fff; }
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed #d9cbb8;
+}
+.hours-list li span:last-child {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.contact-info p { margin-bottom: 0.5rem; }
+
+.reservation-card {
+  background: var(--color-light);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(43, 29, 20, 0.08);
+}
